@@ -6,3 +6,5 @@ this is new line
 another one
 <br>
 from code
+<br>
+last test
